@@ -13,3 +13,7 @@ node main.ts
 ```
 
 It prints the line to stdout. The harness writes it to `/output/entry.txt`.
+
+## Why this line
+
+The excuse follows the winning pattern: a plausible agent mechanism (retrying a submission to be safe) that itself causes the loss, delivered deadpan in one breath — and it owns the loss instead of blaming the judge, the market, or the human.
